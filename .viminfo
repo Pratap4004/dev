@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :x
-|2,0,1761736180,,"x"
+|2,0,1761737298,,"x"
 
 # Search String History (newest to oldest):
 
@@ -25,16 +25,31 @@
 # Registers:
 
 # File marks:
-'0  2  0  ~/file1
-|4,48,2,0,1761736180,"~/file1"
+'0  1  35  ~/file2
+|4,48,1,35,1761737298,"~/file2"
+'1  2  0  ~/file1
+|4,49,2,0,1761736180,"~/file1"
 
 # Jumplist (newest first):
+-'  1  35  ~/file2
+|4,39,1,35,1761737298,"~/file2"
+-'  2  0  ~/file1
+|4,39,2,0,1761736180,"~/file1"
 -'  2  0  ~/file1
 |4,39,2,0,1761736180,"~/file1"
 -'  1  0  ~/file1
 |4,39,1,0,1761736158,"~/file1"
+-'  1  0  ~/file1
+|4,39,1,0,1761736158,"~/file1"
 
 # History of marks within files (newest to oldest):
+
+> ~/file2
+	*	1761737297	0
+	"	1	35
+	^	1	36
+	.	1	35
+	+	1	35
 
 > ~/file1
 	*	1761736177	0
